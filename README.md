@@ -1,5 +1,7 @@
 # Focus Lab
 
+[![Tests](https://github.com/mahamed-yasser/focus-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/mahamed-yasser/focus-lab/actions/workflows/tests.yml)
+
 One study-tracking app (FocusLog) with a weekly Reports view, plus two companions. AI-assisted study project, made by Mahamed Yasser. See PROVENANCE.md and LIMITS.md first.
 
 | Part | What it does | Run |
@@ -10,7 +12,7 @@ One study-tracking app (FocusLog) with a weekly Reports view, plus two companion
 
 Not an installable app and not tested on real phones; see LIMITS.md.
 
-Tests: `./run_tests.sh` (node, python3, optional headless chrome).
+Tests: `./run_tests.sh` (Node, Python 3, optional headless Chrome). CI (`.github/workflows/tests.yml`) runs the same script on Node 22 + Python 3.12; the browser flows run only when `google-chrome` is available and are skipped otherwise, while the Node and Python tests always run.
 
 Layout: `*/core.js|plan.js|selftest.py` are pure logic with tests; `app.js` + `index.html` are thin UI. `evidence/` has screenshots (demo data, not real use) and a synthetic SelfTest run.
 Revision: v4.1 (v3.1 + Reports view, Escape-on-resume fix, prototype-key and import-conflict fixes) after independent review (see docs/ISSUES.md, docs/REDESIGN_PROPOSAL.md). v1 is preserved separately as focus-lab-v1.
